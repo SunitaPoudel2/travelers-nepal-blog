@@ -1,0 +1,142 @@
+body {
+    font-family: 'Georgia', 'Times New Roman', Times, serif;
+    background: #f8f8f8;
+    margin: 0;
+    color: #333;
+}
+
+.blog-page {
+    display: flex;
+    max-width: 1200px;
+    margin: 50px auto;
+    gap: 40px;
+    padding: 0 20px;
+}
+
+.blog-main {
+    flex: 2;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.blog-main h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.blog-meta {
+    font-size: 0.95em;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.blog-main img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.blog-content p {
+    text-align: justify;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    font-size: 1.1em;
+}
+
+blockquote {
+    border-left: 4px solid #f39c12;
+    padding-left: 20px;
+    font-style: italic;
+    color: #555;
+    margin: 30px 0;
+    background: #fdf6f0;
+    border-radius: 5px;
+}
+
+.admin-actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 8px 16px;
+    color: #fff;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn.edit { background: #27ae60; }
+.btn.edit:hover { background: #1e8449; }
+
+.btn.delete { background: #c0392b; }
+.btn.delete:hover { background: #922b21; }
+
+.blog-sidebar {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.author-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.author-card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.author-card h3 {
+    margin: 5px 0;
+    font-size: 1.2em;
+}
+
+.author-card p {
+    font-size: 0.95em;
+    color: #555;
+}
+
+.sidebar-posts h4 {
+    margin-bottom: 15px;
+    color: #222;
+}
+
+.sidebar-post {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.sidebar-post img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.sidebar-post span {
+    font-size: 0.95em;
+    line-height: 1.2;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .blog-page { flex-direction: column; }
+    .blog-main, .blog-sidebar { width: 100%; }
+}
