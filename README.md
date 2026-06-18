@@ -1,32 +1,42 @@
-MY_BLOG (Travel Blog System)
-Project Overview
+# MY_BLOG (Travel Blog System)
 
-MY_BLOG is a full-featured travel blogging web application built using Core PHP and MySQL. It includes an admin panel, REST-style API endpoints, authentication system, and a structured modular architecture.
+## Project Overview
 
-The platform allows users to explore travel blogs, view detailed posts, and contact the site, while admins can manage posts, users, and content dynamically.
+MY_BLOG is a full-stack travel blog web application built using Core PHP and MySQL. It includes an admin panel, API system, authentication, and structured modular architecture.
 
-Features
-User Side
-View travel blog posts
-Read full blog details
-Contact form system
-About page
-Responsive UI design
-Dynamic content loading
-Admin Panel
-Admin dashboard
-Add new blog posts
-Edit and delete posts
-Manage user accounts
-Edit admin profile
-Image upload handling
-API System
-REST-style API endpoints
-Config-based API handling
-Image upload API
-Map integration support
-Reusable API functions
-Project Structure
+The platform allows users to explore travel blogs, read detailed posts, and contact the site, while admins manage posts, users, and content dynamically.
+
+---
+
+## Features
+
+### User Side
+- View travel blog posts
+- Read blog details
+- Contact form system
+- About page
+- Responsive design
+- Dynamic content loading
+
+### Admin Panel
+- Admin dashboard
+- Add blog posts
+- Edit blog posts
+- Delete blog posts
+- Manage users
+- Edit admin profile
+- Upload images
+
+### API System
+- Config-based API structure
+- Image upload API
+- Map integration support
+- Reusable API functions
+
+---
+
+## Project Structure
+
 MY_BLOG/
 │
 ├── admin/
@@ -68,83 +78,91 @@ MY_BLOG/
 │
 ├── index.php
 └── README.md
-Technologies Used
-Frontend
-HTML5
-CSS3
-JavaScript
-Backend
-Core PHP
-Database
-MySQL
-API Layer
-PHP-based REST API structure
-Installation Guide
-1. Clone Repository
-git clone https://github.com/your-username/my_blog.git
-2. Move Project
 
-Place in:
+---
 
-htdocs (XAMPP)
-or
-www (MAMP)
-3. Create Database
+## Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+- Core PHP
+- MySQL
+
+---
+
+## Installation
+
+### 1. Clone Repository
+git clone https://github.com/SunitaPoudel2/travelers-nepal-blog.git
+
+### 2. Move Project
+Place inside:
+htdocs (XAMPP) or www (MAMP)
+
+### 3. Create Database
 CREATE DATABASE my_blog;
-4. Import Database
 
-Import your .sql file using phpMyAdmin.
+### 4. Import Database
+Import your SQL file into phpMyAdmin
 
-5. Configure Database
-
-Edit:
-
-config/database.php
+### 5. Configure Database
+Edit config/database.php
 
 Update:
-
 $host = "localhost";
 $username = "root";
 $password = "";
 $dbname = "my_blog";
-6. Run Project
+
+### 6. Run Project
 http://localhost/my_blog
-Key Modules
-Authentication System
-Login / Logout system
-Session handling
-Admin protection
-Blog System
-Create posts
-Edit posts
-Delete posts
-View blog details
-API System
-Upload image API
-Config-based API structure
-Map integration support
-Learning Outcomes
 
-This project demonstrates:
+---
 
-Full-stack PHP development
-MVC-style folder structure
-REST-style API creation
-MySQL database handling
-Admin panel development
-File upload system
-Session-based authentication
-Modular PHP architecture
-Future Improvements
-JWT authentication for API
-Comment system
-Blog search & filtering
-Pagination system
-Security improvements (CSRF protection)
-SEO optimization
-React/Vue frontend integration
-Author
+## Key Modules
 
-Sunita Poudel
-Email: sunitapoudel247@gmail.com
-GitHub: https://github.com/SunitaPoudel2
+- Authentication system
+- Blog CRUD system
+- Admin dashboard
+- API system
+- Image upload system
+- Session management
+
+---
+
+## Learning Outcomes
+
+- Core PHP development
+- MySQL integration
+- CRUD operations
+- Admin panel development
+- API creation
+- File upload handling
+- Session-based authentication
+
+---
+
+## Future Improvements
+
+- Comment system
+- Blog search feature
+- Pagination
+- JWT API authentication
+- Security improvements (CSRF protection)
+- SEO optimization
+
+---
+
+## Author
+
+Sunita Poudel  
+Email: sunitapoudel247@gmail.com  
+GitHub: https://github.com/SunitaPoudel2  
+LinkedIn: https://www.linkedin.com/in/sunita-poudel-a50694311  
+
+---
+
+## License
+
+This project is for educational and portfolio purposes.
